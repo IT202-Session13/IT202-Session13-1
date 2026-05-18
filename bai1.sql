@@ -1,8 +1,8 @@
-DROP TRIGGER IF EXISTS prevent_past_appointments;
+DROP TRIGGER IF EXISTS trigger_before_appointments;
 
 DELIMITER //
 
-CREATE TRIGGER prevent_past_appointments
+CREATE TRIGGER trigger_before_appointments
 BEFORE UPDATE ON appointments
 FOR EACH ROW
 BEGIN
